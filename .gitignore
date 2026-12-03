@@ -1,0 +1,6 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+src/my_first_pkg/
